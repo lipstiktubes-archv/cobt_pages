@@ -1,6 +1,7 @@
 {
   "version": 1,
   "vaults": [
+    "vault-dpd-carrier-aware-multikernel-nn-hybrid-20261201.json",
     "vault-dpd-six-optimization-methods-20261201.json",
     "vault-dpd-rl-open-problems-solutions-20261201.json",
     "vault-dpd-multikernel-volterra-literature-20261130.json",
