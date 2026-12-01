@@ -1,6 +1,7 @@
 {
   "version": 1,
   "vaults": [
+    "vault-dpd-rl-open-problems-solutions-20261201.json",
     "vault-dpd-multikernel-volterra-literature-20261130.json",
     "vault-dpd-spsa-zeroth-order-linearization-research-20261127.json",
     "vault-dpd-ilc-outband-energy-cross-term-20261127.json",
